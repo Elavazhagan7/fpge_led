@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=/home/elavazhagan-senthilkumar/led_fpga/fpga/led_blink.ncd
+OUTFILE=/home/elavazhagan-senthilkumar/led_fpga/fpga/led_blink.bit
+FAMILY=Spartan6
+PART=xc6slx16-3csg324
+WORKINGDIR=/home/elavazhagan-senthilkumar/led_fpga/fpga
+LICENSE=WebPack
+USER_INFO=214356039_0_0_153

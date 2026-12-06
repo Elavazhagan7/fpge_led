@@ -1,0 +1,8 @@
+INTSTYLE=impact
+INFILE=/home/elavazhagan-senthilkumar/led_fpga/fpga/impact.xsl
+OUTFILE=/home/elavazhagan-senthilkumar/led_fpga/fpga/impact.xsl
+FAMILY=None
+PART=None
+WORKINGDIR=/home/elavazhagan-senthilkumar/led_fpga/fpga
+LICENSE=iMPACT
+USER_INFO=iMPACT

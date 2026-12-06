@@ -1,0 +1,17 @@
+//! **************************************************************************
+// Written by: Map P.20131013 on Fri Nov 27 19:27:53 2026
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "clk" LOCATE = SITE "V10" LEVEL 1;
+COMP "led" LOCATE = SITE "U16" LEVEL 1;
+TIMEGRP sys_clk_pin = BEL "led_state" BEL "count_0" BEL "count_1" BEL
+        "count_2" BEL "count_3" BEL "count_4" BEL "count_5" BEL "count_6" BEL
+        "count_7" BEL "count_8" BEL "count_9" BEL "count_10" BEL "count_11"
+        BEL "count_12" BEL "count_13" BEL "count_14" BEL "count_15" BEL
+        "count_16" BEL "count_17" BEL "count_18" BEL "count_19" BEL "count_20"
+        BEL "count_21" BEL "count_22" BEL "count_23" BEL "count_24" BEL
+        "count_25" BEL "clk_BUFGP/BUFG";
+TS_sys_clk_pin = PERIOD TIMEGRP "sys_clk_pin" 10 ns HIGH 50%;
+SCHEMATIC END;
+
